@@ -1,0 +1,1 @@
+The `/character` command returns a character block for use with *Dungeons & Dragons*. This command takes no arguments. Six sets of four d6's will be rolled, and three highest results will be summed up in each set. The sum of every set will also be displayed.<br><br>**Usage:**<br>`/character` will return a randomly-rolled *D&D* stat block.
