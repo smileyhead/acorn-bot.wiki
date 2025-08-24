@@ -1,0 +1,1 @@
+The `/flip` command flips a coin, with a 50/50 chance of it either landing on heads or tails, and returns the result. Emotes of Forint (HUF) coins are added for flare. This command takes no arguments.<br><br>**Usage:**<br>`/flip` returns the result of a coin-flip.
